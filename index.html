@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Your Name – Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+
+<body>
+    <!-- Header / Title -->
+    <h1>Ahmad Safa</h1>
+    <p>Student | Aspiring Developer | Beirut</p>
+
+    <!-- Simple navigation -->
+    <p>
+        <a href="#contact">Jump to Contact</a> |
+        <a href="#skills">Jump to Skills</a> |
+        <a href="page2.html">Go to Page 2 →</a>
+    </p>
+
+    <!-- About + Image (required: image + text + headlines) -->
+    <h2>About Me</h2>
+    <p>Hello! Ahmad Safa. I enjoy building simple websites and learning new tech.</p>
+    <img src="images/profile.jpg" alt="Portrait of Your Name" width="200">
+
+    <!-- Table (required) -->
+    <h2 id="skills">Skills Table</h2>
+    <table border="1" cellpadding="8">
+        <thead>
+            <tr>
+                <th>Skill</th>
+                <th>Level</th>
+                <th>Notes</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>HTML</td>
+                <td>Intermediate</td>
+                <td>Semantic tags, forms</td>
+            </tr>
+            <tr>
+                <td>CSS</td>
+                <td>Basic</td>
+                <td>Layouts, selectors</td>
+            </tr>
+            <tr>
+                <td>JavaScript</td>
+                <td>Basic</td>
+                <td>DOM, fetch</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- Form (required: inputs + buttons) -->
+    <h2 id="contact">Contact Me</h2>
+    <p>Fill this demo form to say hello (no backend, just HTML).</p>
+
+    <form>
+        <p>
+            <label for="name">Name:</label><br>
+            <input id="name" name="name" type="text" placeholder="Your full name" required>
+        </p>
+        <p>
+            <label for="email">Email:</label><br>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required>
+        </p>
+        <p>
+            <label for="msg">Message:</label><br>
+            <textarea id="msg" name="message" rows="4" cols="40" placeholder="Write your message..."></textarea>
+        </p>
+        <p>
+            <button type="submit">Send</button>
+            <button type="reset">Clear</button>
+        </p>
+    </form>
+
+    <p>Go to the <a href="page2.html">second page</a> for more dummy content.</p>
+</body>
+
+</html>
